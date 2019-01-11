@@ -5,11 +5,11 @@
 * 用户角色用于控制路由访问和菜单
 
 #### 问题集锦
-* Django Mysql SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED.
+1.  Django Mysql SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED.
 ```
 django.db.utils.ProgrammingError: (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED' at line 1")
 ```
-* setting.py--->DATABASES 添加
+解决办法: setting.py--->DATABASES 添加,建议使用MySQL 5.6+
 ```
 'OPTIONS':{'isolation_level':None}
 ```
