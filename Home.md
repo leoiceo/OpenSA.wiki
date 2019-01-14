@@ -1,5 +1,6 @@
 **中文指南**
 ### 资产管理
+![cmdb](https://github.com/leoiceo/OpenSA/blob/master/cmdb.png)
 * 一个极简的CMDB
 ### 作业管理
 * 脚本管理
