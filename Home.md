@@ -1,6 +1,12 @@
 ### 资产管理
 ![cmdb](https://github.com/leoiceo/OpenSA/blob/master/screenshots/cmdb.png)
 * 一个极简的CMDB
+* 产品管理 
+1. 包含应用层服务管理 
+2. 按产品生成架构图
+* 业务环境
+* 地区管理 
+* IDC
 ### 作业管理
 * 脚本管理
 1. 支持脚本类型（sh,py,bat）
