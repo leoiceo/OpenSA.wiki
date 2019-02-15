@@ -58,7 +58,17 @@
 ### 未来开发计划
 * 持续集成(待开发)
 * 灰度发布(待开发)
-* 反向代理可视化(待开发)
+* 反向代理(待开发)
+* 工单系统(待开发)
+ * 常用工作流程在线化管理审核，通知
+ * 上线工单
+ * 资源申请工单
+* SQL审核(待开发)
+ * SQL查询
+ * SQL上线
+ * SQL优化(SQLAdvisor、SOAR、MySQLTuning)
+ * 数据库审核
+ * 权限分配
 
 #### 问题集锦
 1.  Django Mysql SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED.
