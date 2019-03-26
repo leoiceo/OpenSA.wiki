@@ -79,3 +79,7 @@ django.db.utils.ProgrammingError: (1064, "You have an error in your SQL syntax; 
 ```
 'OPTIONS':{'isolation_level':None}
 ```
+2. celery 4.2 过期或者撤销任务崩溃的问题为celery Bug,将在在4.3版本修复
+```
+pip install celery==4.3.0rc1
+```
