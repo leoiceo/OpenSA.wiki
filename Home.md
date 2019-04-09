@@ -84,3 +84,14 @@ django.db.utils.ProgrammingError: (1064, "You have an error in your SQL syntax; 
 ```
 pip install celery==4.3.0rc1
 ```
+3. 关于国际化问题,由于精力有限可自行修改翻译文件
+* 国际化文件生成
+```
+django-admin makemessages -l en
+```
+* 修改`opensa/locale/en/LC_MESSAGES/django.po`
+
+* 编译一下，这样翻译才会生效
+```
+django-admin compilemessages
+```
