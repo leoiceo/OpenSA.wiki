@@ -95,3 +95,32 @@ django-admin makemessages -l en
 ```
 django-admin compilemessages
 ```
+4. OperationalError(2006, 'MySQL server has gone away')
+* 设置 'CONN_MAX_AGE': 60 ，并不能解决问题
+* 本地修改store_result（）：site-packages/django_celery_results/managers.py#L87
+```
+def store_result(self, content_type, content_encoding,
+                 task_id, result, status,
+                 traceback=None, meta=None):
+    """Store the result and status of a task.
+    """
+    fields = {
+        'status': status,
+        'result': result,
+        'traceback': traceback,
+        'meta': meta,
+        'content_encoding': content_encoding,
+        'content_type': content_type,
+    }
+    
+    #Fix temporary (2006, 'MySQL server has gone away')
+    from django.db import close_old_connections
+    close_old_connections()
+
+    obj, created = self.get_or_create(task_id=task_id, defaults=fields)
+    if not created:
+        for k, v in items(fields):
+            setattr(obj, k, v)
+        obj.save()
+    return obj
+```
