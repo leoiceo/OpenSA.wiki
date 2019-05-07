@@ -124,3 +124,7 @@ def store_result(self, content_type, content_encoding,
         obj.save()
     return obj
 ```
+* 解决安装python3.7后YUM无法使用
+* 打开/usr/bin/yum 
+* 将#!/usr/bin/python 修改为 #!/usr/bin/python2.6,保存退出
+* 测试是否修复 `yum list`
